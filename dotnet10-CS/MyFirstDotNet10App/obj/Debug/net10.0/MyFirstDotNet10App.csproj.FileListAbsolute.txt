@@ -1,0 +1,14 @@
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\bin\Debug\net10.0\MyFirstDotNet10App.exe
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\bin\Debug\net10.0\MyFirstDotNet10App.deps.json
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\bin\Debug\net10.0\MyFirstDotNet10App.runtimeconfig.json
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\bin\Debug\net10.0\MyFirstDotNet10App.dll
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\bin\Debug\net10.0\MyFirstDotNet10App.pdb
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\obj\Debug\net10.0\MyFirstDotNet10App.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\obj\Debug\net10.0\MyFirstDotNet10App.AssemblyInfoInputs.cache
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\obj\Debug\net10.0\MyFirstDotNet10App.AssemblyInfo.cs
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\obj\Debug\net10.0\MyFirstDotNet10App.csproj.CoreCompileInputs.cache
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\obj\Debug\net10.0\MyFirstDotNet10App.dll
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\obj\Debug\net10.0\refint\MyFirstDotNet10App.dll
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\obj\Debug\net10.0\MyFirstDotNet10App.pdb
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\obj\Debug\net10.0\MyFirstDotNet10App.genruntimeconfig.cache
+c:\Users\sifishmen\VS_Code\dotnet10-dev\dotnet10-CS\MyFirstDotNet10App\obj\Debug\net10.0\ref\MyFirstDotNet10App.dll
